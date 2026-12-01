@@ -73,6 +73,7 @@ Every problem is an opportunity to learn something new.
 ## Math
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -111,6 +112,7 @@ Every problem is an opportunity to learn something new.
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [1201-ugly-number-iii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -144,6 +146,7 @@ Every problem is an opportunity to learn something new.
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Trie
 |  |
@@ -164,4 +167,24 @@ Every problem is an opportunity to learn something new.
 | ------- |
 | [0040-combination-sum-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0040-combination-sum-ii) |
 | [0140-word-break-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0140-word-break-ii) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
