@@ -57,6 +57,7 @@ Every problem is an opportunity to learn something new.
 | [0056-merge-intervals](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0139-word-break](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0140-word-break-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -88,6 +89,7 @@ Every problem is an opportunity to learn something new.
 | ------- |
 | [0139-word-break](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0140-word-break-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Sliding Window
 |  |
@@ -102,6 +104,7 @@ Every problem is an opportunity to learn something new.
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0056-merge-intervals) |
+| [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3467-transform-array-by-parity](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3467-transform-array-by-parity) |
 ## Quicksort
@@ -138,6 +141,7 @@ Every problem is an opportunity to learn something new.
 | ------- |
 | [0139-word-break](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0140-word-break-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Enumeration
 |  |
@@ -187,4 +191,16 @@ Every problem is an opportunity to learn something new.
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
