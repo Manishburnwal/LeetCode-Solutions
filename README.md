@@ -145,6 +145,7 @@ Every problem is an opportunity to learn something new.
 | [0140-word-break-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0140-word-break-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
 |  |
 | ------- |
@@ -210,4 +211,8 @@ Every problem is an opportunity to learn something new.
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
