@@ -55,6 +55,7 @@ Every problem is an opportunity to learn something new.
 | [0004-median-of-two-sorted-arrays](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0040-combination-sum-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0040-combination-sum-ii) |
 | [0056-merge-intervals](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0056-merge-intervals) |
+| [0120-triangle](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0140-word-break-ii) |
 | [0216-combination-sum-iii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0216-combination-sum-iii) |
@@ -69,6 +70,7 @@ Every problem is an opportunity to learn something new.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0120-triangle](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0140-word-break-ii) |
 | [0377-combination-sum-iv](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0377-combination-sum-iv) |
