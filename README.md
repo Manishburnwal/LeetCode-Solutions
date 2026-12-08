@@ -60,6 +60,7 @@ Every problem is an opportunity to learn something new.
 | [0140-word-break-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0140-word-break-ii) |
 | [0216-combination-sum-iii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0216-combination-sum-iii) |
 | [0377-combination-sum-iv](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0377-combination-sum-iv) |
+| [0930-binary-subarrays-with-sum](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -96,11 +97,13 @@ Every problem is an opportunity to learn something new.
 | ------- |
 | [0139-word-break](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0140-word-break-ii) |
+| [0930-binary-subarrays-with-sum](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Sliding Window
 |  |
 | ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Heap (Priority Queue)
@@ -138,6 +141,7 @@ Every problem is an opportunity to learn something new.
 ## Prefix Sum
 |  |
 | ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 ## Counting
 |  |
