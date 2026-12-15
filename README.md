@@ -66,6 +66,7 @@ Every problem is an opportunity to learn something new.
 | [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1992-find-all-groups-of-farmland](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2073-time-needed-to-buy-tickets](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2256-minimum-average-difference](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -251,4 +252,12 @@ Every problem is an opportunity to learn something new.
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
+## Queue
+|  |
+| ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
+## Simulation
+|  |
+| ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 <!---LeetCode Topics End-->
