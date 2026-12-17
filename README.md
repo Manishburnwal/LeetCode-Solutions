@@ -80,6 +80,7 @@ Every problem is an opportunity to learn something new.
 |  |
 | ------- |
 | [0120-triangle](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0120-triangle) |
+| [0131-palindrome-partitioning](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0140-word-break-ii) |
 | [0377-combination-sum-iv](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0377-combination-sum-iv) |
@@ -166,6 +167,7 @@ Every problem is an opportunity to learn something new.
 ## String
 |  |
 | ------- |
+| [0131-palindrome-partitioning](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0140-word-break-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -201,6 +203,7 @@ Every problem is an opportunity to learn something new.
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0040-combination-sum-ii) |
+| [0131-palindrome-partitioning](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0140-word-break-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0140-word-break-ii) |
 | [0216-combination-sum-iii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0216-combination-sum-iii) |
 ## Combinatorics
