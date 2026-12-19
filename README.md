@@ -65,6 +65,7 @@ Every problem is an opportunity to learn something new.
 | [0930-binary-subarrays-with-sum](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2256-minimum-average-difference](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
@@ -174,6 +175,7 @@ Every problem is an opportunity to learn something new.
 | [0140-word-break-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0140-word-break-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -250,6 +252,7 @@ Every problem is an opportunity to learn something new.
 |  |
 | ------- |
 | [0018-4sum](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0018-4sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## String Matching
 |  |
