@@ -68,6 +68,7 @@ Every problem is an opportunity to learn something new.
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
+| [2104-sum-of-subarray-ranges](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -270,4 +271,12 @@ Every problem is an opportunity to learn something new.
 |  |
 | ------- |
 | [2073-time-needed-to-buy-tickets](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
