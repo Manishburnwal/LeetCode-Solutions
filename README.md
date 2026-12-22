@@ -105,6 +105,7 @@ Every problem is an opportunity to learn something new.
 |  |
 | ------- |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Hash Table
@@ -117,6 +118,7 @@ Every problem is an opportunity to learn something new.
 | [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2301-match-substring-after-replacement](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
 | ------- |
@@ -135,6 +137,7 @@ Every problem is an opportunity to learn something new.
 | [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3467-transform-array-by-parity](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3467-transform-array-by-parity) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Quicksort
 |  |
@@ -167,6 +170,7 @@ Every problem is an opportunity to learn something new.
 |  |
 | ------- |
 | [3467-transform-array-by-parity](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3467-transform-array-by-parity) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -179,6 +183,7 @@ Every problem is an opportunity to learn something new.
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
 |  |
