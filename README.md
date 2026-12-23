@@ -88,6 +88,7 @@ Every problem is an opportunity to learn something new.
 | [0140-word-break-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0140-word-break-ii) |
 | [0377-combination-sum-iv](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0377-combination-sum-iv) |
 | [0509-fibonacci-number](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
+| [2262-total-appeal-of-a-string](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3693-climbing-stairs-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -116,6 +117,7 @@ Every problem is an opportunity to learn something new.
 | [0454-4sum-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0454-4sum-ii) |
 | [0930-binary-subarrays-with-sum](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2262-total-appeal-of-a-string](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -182,6 +184,7 @@ Every problem is an opportunity to learn something new.
 | [1844-replace-all-digits-with-characters](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2262-total-appeal-of-a-string](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
