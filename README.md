@@ -95,6 +95,7 @@ Every problem is an opportunity to learn something new.
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -287,4 +288,8 @@ Every problem is an opportunity to learn something new.
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
