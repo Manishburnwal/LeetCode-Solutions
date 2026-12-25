@@ -97,6 +97,7 @@ Every problem is an opportunity to learn something new.
 | ------- |
 | [0319-bulb-switcher](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -243,11 +244,13 @@ Every problem is an opportunity to learn something new.
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
@@ -292,4 +295,8 @@ Every problem is an opportunity to learn something new.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
