@@ -79,6 +79,7 @@ Every problem is an opportunity to learn something new.
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -176,6 +177,7 @@ Every problem is an opportunity to learn something new.
 | [0930-binary-subarrays-with-sum](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Counting
 |  |
 | ------- |
