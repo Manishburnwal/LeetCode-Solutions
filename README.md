@@ -67,6 +67,7 @@ Every problem is an opportunity to learn something new.
 | [1352-product-of-the-last-k-numbers](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2104-sum-of-subarray-ranges](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
@@ -124,6 +125,7 @@ Every problem is an opportunity to learn something new.
 | [0454-4sum-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0454-4sum-ii) |
 | [0930-binary-subarrays-with-sum](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -181,6 +183,7 @@ Every problem is an opportunity to learn something new.
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3467-transform-array-by-parity](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3467-transform-array-by-parity) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
@@ -193,6 +196,7 @@ Every problem is an opportunity to learn something new.
 | [1202-smallest-string-with-swaps](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2262-total-appeal-of-a-string](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
