@@ -315,4 +315,8 @@ Every problem is an opportunity to learn something new.
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
