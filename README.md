@@ -160,6 +160,7 @@ Every problem is an opportunity to learn something new.
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0278-first-bad-version](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 ## Divide and Conquer
 |  |
@@ -319,4 +320,8 @@ Every problem is an opportunity to learn something new.
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Manishburnwal/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
